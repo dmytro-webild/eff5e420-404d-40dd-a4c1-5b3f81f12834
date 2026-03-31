@@ -67,7 +67,7 @@ export default function LandingPage() {
         },
       ]}
       layoutOrder="default"
-      imageSrc="http://img.b2bpic.net/free-photo/medium-shot-man-working-with-earphones_23-2149343656.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/medium-shot-man-working-with-earphones_23-2149343656.jpg?_wi=1"
       imageAlt="Professional roof installation services in Hawaii"
       mediaAnimation="slide-up"
     />
@@ -95,14 +95,14 @@ export default function LandingPage() {
           title: "Roof Repair",
           description: "Expert repair services to extend the life of your roof.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-photo/full-shot-architect-holding-blueprints_23-2148269834.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/full-shot-architect-holding-blueprints_23-2148269834.jpg?_wi=1",
             imageAlt: "Roof repair service",
           },
           phoneTwo: {
-            imageSrc: "http://img.b2bpic.net/free-photo/full-shot-architect-holding-blueprints_23-2148269834.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/full-shot-architect-holding-blueprints_23-2148269834.jpg?_wi=2",
             imageAlt: "Roof repair detail",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-working-with-earphones_23-2149343656.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-working-with-earphones_23-2149343656.jpg?_wi=2",
           imageAlt: "residential roof installation Hawaii",
         },
         {
@@ -110,11 +110,11 @@ export default function LandingPage() {
           title: "Metal Roof Installation",
           description: "Durable metal roofing designed for durability and performance.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-wooden-fence-near-rocky-shore-sea_181624-3394.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-wooden-fence-near-rocky-shore-sea_181624-3394.jpg?_wi=1",
             imageAlt: "Metal roof installation",
           },
           phoneTwo: {
-            imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-wooden-fence-near-rocky-shore-sea_181624-3394.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-wooden-fence-near-rocky-shore-sea_181624-3394.jpg?_wi=2",
             imageAlt: "Metal roof detail",
           },
           imageSrc: "http://img.b2bpic.net/free-photo/young-men-collaborating-notepad-with-materials_23-2147655857.jpg",
@@ -125,14 +125,14 @@ export default function LandingPage() {
           title: "Emergency Roof Repair",
           description: "Rapid response for storm damage and unexpected roof failures.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-photo/technician-holds-screwdriver-holds-thumb_1150-24065.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/technician-holds-screwdriver-holds-thumb_1150-24065.jpg?_wi=1",
             imageAlt: "Emergency roof service",
           },
           phoneTwo: {
-            imageSrc: "http://img.b2bpic.net/free-photo/technician-holds-screwdriver-holds-thumb_1150-24065.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/technician-holds-screwdriver-holds-thumb_1150-24065.jpg?_wi=2",
             imageAlt: "Emergency repair",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-architect-holding-blueprints_23-2148269834.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-architect-holding-blueprints_23-2148269834.jpg?_wi=3",
           imageAlt: "roof repair service Hawaii",
         },
         {
@@ -140,14 +140,14 @@ export default function LandingPage() {
           title: "Residential Roofing",
           description: "Full-scale roofing installations for all types of homes.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-working-with-earphones_23-2149343656.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-working-with-earphones_23-2149343656.jpg?_wi=3",
             imageAlt: "Residential roofing",
           },
           phoneTwo: {
-            imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-working-with-earphones_23-2149343656.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-working-with-earphones_23-2149343656.jpg?_wi=4",
             imageAlt: "Residential roofing detail",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-wooden-fence-near-rocky-shore-sea_181624-3394.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-wooden-fence-near-rocky-shore-sea_181624-3394.jpg?_wi=3",
           imageAlt: "metal roof installation Kona",
         },
       ]}
@@ -168,7 +168,7 @@ export default function LandingPage() {
           name: "Tracy W.",
           role: "Kona, HI",
           testimonial: "Fantastic job on our roof! Pricing was fair, workmanship was quality, and the timing was quick!",
-          imageSrc: "http://img.b2bpic.net/free-photo/airbnb-host-welcoming-guests_23-2149872002.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/airbnb-host-welcoming-guests_23-2149872002.jpg?_wi=1",
         },
         {
           id: "2",
@@ -196,7 +196,7 @@ export default function LandingPage() {
           name: "Robert K.",
           role: "Hilo, HI",
           testimonial: "Highly recommended. The team was punctual, tidy, and did an exceptional job on our metal roof.",
-          imageSrc: "http://img.b2bpic.net/free-photo/airbnb-host-welcoming-guests_23-2149872002.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/airbnb-host-welcoming-guests_23-2149872002.jpg?_wi=2",
         },
       ]}
       title="Hear From Our Happy Homeowners"
