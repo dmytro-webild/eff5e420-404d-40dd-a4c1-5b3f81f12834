@@ -106,11 +106,11 @@ export default function LandingPage() {
         {
           id: "2",          name: "James W.",          role: "Waikoloa Village, HI",          testimonial: "During the recent gale force winds… his job held up great. Reasonably priced. Wouldn’t hesitate to call James.",          imageSrc: "http://img.b2bpic.net/free-photo/side-view-family-celebrating-birthday-together_23-2150598987.jpg"},
         {
-          id: "3",          name: "Jim P.",          role: "Kailua-Kona, HI",          testimonial: "Efficient, professional, friendly, polite, and above and beyond in their work.",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-handsome-smiling-stylish-hipster-lambersexual-model_158538-17984.jpg?id=16774597"},
+          id: "3",          name: "Jim P.",          role: "Kailua-Kona, HI",          testimonial: "Efficient, professional, friendly, polite, and above and beyond in their work.",          imageSrc: "http://img.b2bpic.net/premium-photo/palm-trees-by-road-against-clear-sky_1647890-2.jpg?id=107525661"},
         {
           id: "4",          name: "Laura J.",          role: "Naalehu, HI",          testimonial: "Competent, professional, and reliable… Rivera Roofing deserves all five stars.",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-caucasian-tanned-woman-romantic-pink-dress-round-earings-silver-bracelet-sunglasses-with-wild-flowers_343596-2448.jpg"},
         {
-          id: "5",          name: "Robert K.",          role: "Hilo, HI",          testimonial: "Highly recommended. The team was punctual, tidy, and did an exceptional job on our metal roof.",          imageSrc: "http://img.b2bpic.net/free-photo/airbnb-host-welcoming-guests_23-2149872002.jpg?_wi=2"},
+          id: "5",          name: "Robert K.",          role: "Hilo, HI",          testimonial: "Highly recommended. The team was punctual, tidy, and did an exceptional job on our metal roof.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BgyqUl9OzBXegd17hlTY4xUUzC/uploaded-1774925766446-oa7cggys.avif"},
       ]}
       title="Hear From Our Happy Homeowners"
       description="Don't just take our word for it—read what our satisfied clients across the Big Island have to say."
@@ -129,7 +129,7 @@ export default function LandingPage() {
         { name: "service", type: "text", placeholder: "Service Needed" },
       ]}
       textarea={{ name: "message", placeholder: "Your Message", rows: 4 }}
-      imageSrc="http://img.b2bpic.net/free-photo/professional-female-driver-operating-forklift-vehicle_23-2150248811.jpg"
+      imageSrc="http://img.b2bpic.net/premium-photo/removal-old-roof-replacement-roofs-with-new-roof-shingle-being-applied-home-roof-construction_73110-10429.jpg?id=16318278"
       imageAlt="Contact JB Rivera & Sons"
       buttonText="Send Request"
     />
