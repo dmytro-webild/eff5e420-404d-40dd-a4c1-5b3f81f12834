@@ -102,11 +102,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",          name: "Tracy W.",          role: "Kona, HI",          testimonial: "Fantastic job on our roof! Pricing was fair, workmanship was quality, and the timing was quick!",          imageSrc: "http://img.b2bpic.net/free-photo/airbnb-host-welcoming-guests_23-2149872002.jpg?_wi=1"},
+          id: "1",          name: "Tracy W.",          role: "Kona, HI",          testimonial: "Fantastic job on our roof! Pricing was fair, workmanship was quality, and the timing was quick!",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BgyqUl9OzBXegd17hlTY4xUUzC/uploaded-1774925631367-a6umqwhf.avif"},
         {
           id: "2",          name: "James W.",          role: "Waikoloa Village, HI",          testimonial: "During the recent gale force winds… his job held up great. Reasonably priced. Wouldn’t hesitate to call James.",          imageSrc: "http://img.b2bpic.net/free-photo/side-view-family-celebrating-birthday-together_23-2150598987.jpg"},
         {
-          id: "3",          name: "Jim P.",          role: "Kailua-Kona, HI",          testimonial: "Efficient, professional, friendly, polite, and above and beyond in their work.",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-satisfied-young-female-with-positive-expression-wears-summer-hat-stylish-blouse-sits-comfortable-chair-outdoor-holds-cell-phone-surf-social-networks-downloads-photos-page_273609-2364.jpg"},
+          id: "3",          name: "Jim P.",          role: "Kailua-Kona, HI",          testimonial: "Efficient, professional, friendly, polite, and above and beyond in their work.",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-handsome-smiling-stylish-hipster-lambersexual-model_158538-17984.jpg?id=16774597"},
         {
           id: "4",          name: "Laura J.",          role: "Naalehu, HI",          testimonial: "Competent, professional, and reliable… Rivera Roofing deserves all five stars.",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-caucasian-tanned-woman-romantic-pink-dress-round-earings-silver-bracelet-sunglasses-with-wild-flowers_343596-2448.jpg"},
         {
